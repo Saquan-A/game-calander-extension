@@ -1,1 +1,0 @@
-const apiURL = 'https://api.rawg.io/api/';
